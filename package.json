@@ -1,0 +1,33 @@
+{
+  "name": "stl-mesh-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI for STL topology diagnostics (non-manifold edges, open holes, inverted normals, signed volume) and reproducible Binary STL vs ASCII STL vs 3MF benchmarks.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "stl-audit": "./bin/stl-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node bin/stl-audit.mjs --demo",
+    "bench": "node bin/stl-audit.mjs --bench"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://stlrepairlab.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jerryjiao/stl-mesh-audit.git"
+  },
+  "keywords": [
+    "3d-printing",
+    "stl",
+    "3mf",
+    "mesh-repair",
+    "non-manifold",
+    "bambu-studio",
+    "prusaslicer",
+    "cura"
+  ]
+}
