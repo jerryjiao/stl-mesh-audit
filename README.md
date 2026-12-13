@@ -84,6 +84,20 @@ If `stl-audit` flags topology defects and you need interactive browser-local rep
 - **[Bambu Studio Fix Model on Mac & Linux](https://stlrepairlab.com/bambu-studio-fix-model-mac)** — Preserve plate coordinates via `Replace with STL` without a Windows VM
 - **[3MF vs. STL Decision Guide](https://stlrepairlab.com/3mf-vs-stl)** — 6-scenario workflow matrix & measured compression thresholds
 - **[3MF to STL Converter](https://stlrepairlab.com/3mf-to-stl)** / **[STL to 3MF Packager](https://stlrepairlab.com/stl-to-3mf)** / **[Local G-code Viewer](https://stlrepairlab.com/gcode-viewer)**
+- **[STL File Repair: Header & 84+50N Byte Integrity](https://stlrepairlab.com/stl-file-repair)** — Bypass the legacy `"solid"` binary header trap and verify truncated exports
+- **[STL mm to Inches Scale Fix (25.4x / 1000x)](https://stlrepairlab.com/stl-mm-to-inches-scale-fix)** — Bidirectional mm/cm/m/inch slicer percentage matrix for Fusion, Blender, SolidWorks & Tinkercad
+- **[STL to STEP Readiness Auditor](https://stlrepairlab.com/stl-to-step-when-you-need-cad)** / **[STEP to STL Tolerance Calculator](https://stlrepairlab.com/step-to-stl)** — Local chord-height, angular deviation, CAD face ceiling, and bore-shrink calculators
+- **[OBJ to STL Converter](https://stlrepairlab.com/obj-to-stl)** — Browser-local N-gon triangulation and Y-up to Z-up axis conversion
+
+## Remote MCP Server (Read-Only Docs)
+
+[![STL Repair Lab MCP connector](https://glama.ai/mcp/connectors/com.stlrepairlab/stl-repair-lab/badges/score.svg)](https://glama.ai/mcp/connectors/com.stlrepairlab/stl-repair-lab)
+
+AI coding agents can query the same STL/3MF/STEP/G-code troubleshooting documentation over Streamable HTTP with zero authentication:
+
+- **Endpoint**: `https://stlrepairlab.com/mcp`
+- **Official MCP Registry**: `com.stlrepairlab/stl-repair-lab`
+- **Glama Connector**: [glama.ai/mcp/connectors/com.stlrepairlab/stl-repair-lab](https://glama.ai/mcp/connectors/com.stlrepairlab/stl-repair-lab)
 
 ## License
 
