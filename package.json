@@ -20,13 +20,24 @@
     "type": "git",
     "url": "https://github.com/jerryjiao/stl-mesh-audit.git"
   },
+  "bugs": {
+    "url": "https://github.com/jerryjiao/stl-mesh-audit/issues"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "3d-printing",
     "stl",
     "3mf",
+    "gcode",
     "mesh-repair",
     "non-manifold",
     "bambu-studio",
+    "orcaslicer",
     "prusaslicer",
     "cura"
   ]

@@ -87,6 +87,7 @@ If `stl-audit` flags topology defects and you need interactive browser-local rep
 - **[STL File Repair: Header & 84+50N Byte Integrity](https://stlrepairlab.com/stl-file-repair)** — Bypass the legacy `"solid"` binary header trap and verify truncated exports
 - **[STL mm to Inches Scale Fix (25.4x / 1000x)](https://stlrepairlab.com/stl-mm-to-inches-scale-fix)** — Bidirectional mm/cm/m/inch slicer percentage matrix for Fusion, Blender, SolidWorks & Tinkercad
 - **[STL to STEP Readiness Auditor](https://stlrepairlab.com/stl-to-step-when-you-need-cad)** / **[STEP to STL Tolerance Calculator](https://stlrepairlab.com/step-to-stl)** — Local chord-height, angular deviation, CAD face ceiling, and bore-shrink calculators
+- **[STL to G-code Firmware & Nozzle Safety Validator](https://stlrepairlab.com/stl-to-gcode)** — Validate Marlin/Klipper/Bambu `M82`/`M83` Start G-code and volumetric nozzle flow caps before printing
 - **[OBJ to STL Converter](https://stlrepairlab.com/obj-to-stl)** — Browser-local N-gon triangulation and Y-up to Z-up axis conversion
 
 ## Remote MCP Server (Read-Only Docs)
